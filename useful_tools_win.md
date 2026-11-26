@@ -7,4 +7,5 @@ winget install -e --id szTheory.exifcleaner
 winget install Microsoft.Edit
 winget install  -e --id=GNU.MidnightCommander 
 winget install -e --id NSIS.NSIS
+winget install -e --id Obsidian.Obsidian
 ```
