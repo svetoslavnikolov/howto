@@ -11,3 +11,5 @@
   Windows Explorer can create the document from context menu
 * [RegisterTemplate.cmd.md](./RegisterTemplate.cmd.md) <br>
   Call `RegisterTemplate.ps1`
+* [WiX.md](./WiX.md) <br>
+  Create an MSI installer with WiX and CMake (shortcuts, file types, templates)
